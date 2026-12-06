@@ -1,0 +1,20 @@
+# Original datasets: keep local, never publish
+/fraudDataset.csv
+/InventoryDataset.csv
+/data/*.csv
+
+# Previous implementations and local outputs
+/archive/
+/outputs/*
+!/outputs/.gitkeep
+
+# VM evidence and submission artifacts
+/evidence/*
+!/evidence/.gitkeep
+/submission/*.pdf
+/team/*.xlsx
+
+# Temporary files
+.ipynb_checkpoints/
+__pycache__/
+*.zip
